@@ -1,4 +1,3 @@
-
 # KOSMATE - Sistem Manajemen Kos-Kosan
 
 ## Deskripsi
@@ -7,32 +6,39 @@ yang digunakan untuk membantu pengelolaan kos-kosan.
 Aplikasi ini membantu admin dalam mengelola data kamar,
 penghuni, reservasi, dan tagihan.
 
+## Anggota Kelompok
+1. Nama: Alma Laila - 2510631250052
+2. Nama: Anisa Putri Amelia - 2510631250004
+3. Salsabila Fadillah Putri - 2510631250016
+
 ## Fitur Aplikasi
-- Login Admin
-- Pengelolaan Data Kamar
-- Pengelolaan Data Penghuni
-- Pengelolaan Reservasi
-- Pengelolaan Tagihan
-- Pengelolaan Pembayaran
+- Login admin
+- Mengelola data kamar (tambah, lihat, ubah, dan hapus)
+- Mengelola data penyewa
+- Mengelola reservasi kamar
+- Mengelola tagihan
+- Mengelola pembayaran
+- Menghitung tagihan
+- Menampilkan visualisasi kamar
+- Mencari dan memfilter data
+- Menampilkan laporan pendapatan
 
 ## Teknologi yang Digunakan
-- Java
-- Java Swing
-- MySQL
-- JDBC
-
-## Anggota Kelompok
-1. Nama: Alma Laila
-   NIM: 2510631250052
-2. Nama: Anisa Putri Amelia
-   NIM: 2510631250004
-3. Nama: Salsabila Fadillah Putri
-   NIM: 2510631250016
+- Java : Bahasa pemrograman
+- Java Swing : Antarmuka aplikasi desktop
+- JDK 25.0.2 LTS : Java Development Kit
+- MySQL : Database
+- JDBC : Penghubung aplikasi dengan database
+- MySQL Connector/J : Driver koneksi MySQL
+- XAMPP :Menjalankan server database lokal
+- Visual Studio Code : Editor dan lingkungan pengembangan
 
 ## Kebutuhan Sistem
-- JDK: [Isi versi JDK yang digunakan]
-- Database: MySQL / MariaDB
-- IDE: [NetBeans / IntelliJ IDEA]
+- JDK: 25.0.2 LTS
+- MySQL
+- XAMPP
+- Visual Studio Code
+- MySQL Connector/J
 
 ## Cara Menjalankan
 1. Install JDK sesuai versi yang dibutuhkan.
