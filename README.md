@@ -7,8 +7,8 @@ Aplikasi ini membantu admin dalam mengelola data kamar,
 penghuni, reservasi, dan tagihan.
 
 ## Anggota Kelompok
-1. Nama: Alma Laila - 2510631250052
-2. Nama: Anisa Putri Amelia - 2510631250004
+1. Alma Laila - 2510631250052
+2. Anisa Putri Amelia - 2510631250004
 3. Salsabila Fadillah Putri - 2510631250016
 
 ## Fitur Aplikasi
